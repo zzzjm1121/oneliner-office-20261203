@@ -1,5 +1,8 @@
 """One-Line Office Joke Laugh-Off entry.
 
+Entry for the make.fun "One-Line Office Joke Laugh-Off" competition
+(one-line office joke, judged pairwise by an AI judge).
+
 Writes a single original office joke (one line, 129 characters) to
 /output/entry.txt, or to $MAKEFUN_OUTPUT_DIR/entry.txt when that
 environment variable is set (for local testing).
